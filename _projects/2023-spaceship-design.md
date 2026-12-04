@@ -1,19 +1,20 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
+title: Automobile Air-Conditioning System
+description: "A thermodynamic analysis of converting an automotive A/C system from R-134a to R-1234yf while maintaining 6.50 kW of cooling capacity."
 technologies:
-  - SolidWorks
-  - Machining
+  - Vapor-Compression Refrigeration
+  - Refrigerant Property Tables
+  - Thermodynamic Cycle Analysis
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+For my MAE 2210 thermodynamics project at Cornell, I’m evaluating how switching from R-134a to R-1234yf affects the performance of an automobile air-conditioning system. The replacement system must deliver **6.50 kW of cooling** with the evaporator at **5 °C** and the condenser at **50 °C**. Both cycles use a compressor isentropic efficiency of **75%**.
 
-In 2021, NASA asked me to design a spaceship...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+## Cycle analysis
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+I use refrigerant property tables and interpolation to determine the operating pressures and thermodynamic states at the compressor, condenser, expansion valve, and evaporator. From those state properties, I calculate the required refrigerant mass flow rate, compressor power, cooling coefficient of performance, and condenser heat rejection, then compare them with the R-134a baseline.
 
+## Component implications
+
+I compare the compressor inlet volumetric flow rates to estimate how much compressor displacement would need to change at the same speed and volumetric efficiency. I also compare the required mass flow rates and operating pressures to assess whether the expansion valve would need to be resized or adjusted to maintain the same cooling capacity.
