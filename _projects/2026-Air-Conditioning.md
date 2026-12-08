@@ -3,9 +3,7 @@ layout: project
 title: Automobile Air-Conditioning System
 description: "A thermodynamic analysis of converting an automotive A/C system from R-134a to R-1234yf while maintaining 6.50 kW of cooling capacity."
 technologies:
-  - Vapor-Compression Refrigeration
-  - Refrigerant Property Tables
-  - Thermodynamic Cycle Analysis
+
 featured: false   # change to true to always show this project on your home page
 ---
 
