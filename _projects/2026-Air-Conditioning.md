@@ -8,15 +8,14 @@ image: /assets/images/automobile-ac-system.webp
 imagealt: "Diagram of an automotive air-conditioning system showing the compressor, condenser, drier, expansion valve, and evaporator."
 ---
 
+## Project Overview
+
 For my MAE 2210 thermodynamics project at Cornell, I’m evaluating how switching from R-134a to R-1234yf affects the performance of an automobile air-conditioning system. The replacement system must deliver **6.50 kW of cooling** with the evaporator at **5 °C** and the condenser at **50 °C**. Both cycles use a compressor isentropic efficiency of **75%**.
 
 ## Cycle analysis
 
 I use refrigerant property tables and interpolation to determine the operating pressures and thermodynamic states at the compressor, condenser, expansion valve, and evaporator. From those state properties, I calculate the required refrigerant mass flow rate, compressor power, cooling coefficient of performance, and condenser heat rejection, then compare them with the R-134a baseline.
 
-## Component implications
-
-I compare the compressor inlet volumetric flow rates to estimate how much compressor displacement would need to change at the same speed and volumetric efficiency. I also compare the required mass flow rates and operating pressures to assess whether the expansion valve would need to be resized or adjusted to maintain the same cooling capacity.
 
 ## Part A: R-1234yf Operating Pressures
 
