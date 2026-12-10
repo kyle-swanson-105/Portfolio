@@ -4,6 +4,8 @@ title: Automobile Air-Conditioning System
 description: "A thermodynamic analysis of converting an automotive A/C system from R-134a to R-1234yf while maintaining 6.50 kW of cooling capacity."
 technologies:
 featured: true   # change to true to always show this project on your home page
+image: /assets/images/automobile-ac-system.webp
+imagealt: "Diagram of an automotive air-conditioning system showing the compressor, condenser, drier, expansion valve, and evaporator."
 ---
 
 For my MAE 2210 thermodynamics project at Cornell, I’m evaluating how switching from R-134a to R-1234yf affects the performance of an automobile air-conditioning system. The replacement system must deliver **6.50 kW of cooling** with the evaporator at **5 °C** and the condenser at **50 °C**. Both cycles use a compressor isentropic efficiency of **75%**.
