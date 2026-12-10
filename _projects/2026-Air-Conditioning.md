@@ -16,18 +16,10 @@ I use refrigerant property tables and interpolation to determine the operating p
 
 I compare the compressor inlet volumetric flow rates to estimate how much compressor displacement would need to change at the same speed and volumetric efficiency. I also compare the required mass flow rates and operating pressures to assess whether the expansion valve would need to be resized or adjusted to maintain the same cooling capacity.
 
-<h2>Project Calculations</h2>
+<h2>Part A: R-1234yf Operating Pressures</h2>
 
-<iframe
-  src="{{ '/assets/pdfs/portfolio-project-calculations.pdf' | relative_url }}#view=FitH"
-  title="Automobile air-conditioning system project calculations"
-  style="width: 100%; height: 480px; border: 1px solid #ccc;"
-  loading="lazy">
-</iframe>
-
-<p>
-  <a href="{{ '/assets/pdfs/portfolio-project-calculations.pdf' | relative_url }}"
-     target="_blank" rel="noopener">
-    Open the full calculations PDF
-  </a>
-</p>
+<img
+  src="{{ '/assets/images/part-a-calculations.webp' | relative_url }}"
+  alt="Handwritten calculations for the R-1234yf evaporator pressure, condenser pressure, and compressor pressure ratio."
+  style="max-width: 100%; height: auto;"
+>
