@@ -34,3 +34,11 @@ These are my handwritten calculations for the four thermodynamic states of the R
 ![Handwritten calculations for the refrigeration effect, refrigerant flow rates, compressor power, cooling coefficient of performance, and condenser heat rejection]({{ '/assets/images/part-c-calculations.webp' | relative_url }})
 
 These are my handwritten calculations for the performance of an automotive air-conditioning system using R-1234yf. I used refrigerant enthalpy differences to calculate the refrigeration effect, mass flow rate, and compressor power. The system delivers 6.50 kW of cooling with about 2.00 kW of compressor power, giving a cooling coefficient of performance of 3.25.
+
+## Part D: R-134a vs. R-1234yf Comparison
+
+![Handwritten table comparing R-134a and R-1234yf refrigeration performance, including flow rates, compressor power, cooling COP, and operating pressures]({{ '/assets/images/part-d-comparison.webp' | relative_url }})
+
+**8.** R-1234yf absorbs less heat per kilogram in the evaporator, so it requires **33.75% more refrigerant mass flow** to deliver the same **6.50 kW** of cooling at the same evaporator temperature. The compressor must handle **14.58% more inlet volume flow**, so it needs **14.58% greater displacement** if its speed and volumetric efficiency stay the same. The expansion valve must pass the higher mass flow across a smaller pressure drop (**9.294 bar** instead of **9.563 bar**), so it may need a different setting or size.
+
+This is my handwritten comparison of R-134a and R-1234yf at the same cooling capacity. I calculated each percentage change using R-134a as the baseline. With R-1234yf, the compressor requires 11.62% more power and the cooling coefficient of performance drops from 3.630 to 3.253.
