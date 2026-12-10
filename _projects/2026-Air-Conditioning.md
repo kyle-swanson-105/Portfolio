@@ -10,7 +10,7 @@ imagealt: "Diagram of an automotive air-conditioning system showing the compress
 
 ## Project Overview
 
-For my MAE 2210 thermodynamics project at Cornell, I’m evaluating how switching from R-134a to R-1234yf affects the performance of an automobile air-conditioning system. The replacement system must deliver **6.50 kW of cooling** with the evaporator at **5 °C** and the condenser at **50 °C**. Both cycles use a compressor isentropic efficiency of **75%**.
+For my MAE 2210 thermodynamics project at Cornell, I’m evaluating how switching from R-134a to R-1234yf affects the performance of an automobile air-conditioning system. The replacement system must deliver 6.50 kW of cooling with the evaporator at 5 °C and the condenser at 50 °C. Both cycles use a compressor isentropic efficiency of 75%.
 
 ## Cycle analysis
 
@@ -39,6 +39,10 @@ These are my handwritten calculations for the performance of an automotive air-c
 
 ![Handwritten table comparing R-134a and R-1234yf refrigeration performance, including flow rates, compressor power, cooling COP, and operating pressures]({{ '/assets/images/part-d-comparison.webp' | relative_url }})
 
-**8.** R-1234yf absorbs less heat per kilogram in the evaporator, so it requires **33.75% more refrigerant mass flow** to deliver the same **6.50 kW** of cooling at the same evaporator temperature. The compressor must handle **14.58% more inlet volume flow**, so it needs **14.58% greater displacement** if its speed and volumetric efficiency stay the same. The expansion valve must pass the higher mass flow across a smaller pressure drop (**9.294 bar** instead of **9.563 bar**), so it may need a different setting or size.
+**8.** R-1234yf absorbs less heat per kilogram in the evaporator, so it requires 33.75% more refrigerant mass flow to deliver the same 6.50 kW of cooling at the same evaporator temperature. The compressor must handle 14.58% more inlet volume flow, so it needs 14.58% greater displacement if its speed and volumetric efficiency stay the same. The expansion valve must pass the higher mass flow across a smaller pressure drop (9.294 bar instead of 9.563 bar), so it may need a different setting or size.
 
 This is my handwritten comparison of R-134a and R-1234yf at the same cooling capacity. I calculated each percentage change using R-134a as the baseline. With R-1234yf, the compressor requires 11.62% more power and the cooling coefficient of performance drops from 3.630 to 3.253.
+
+## Conclusion: Recommended Refrigerant
+
+Based on my calculations, I recommend **R-134a** for this automotive air-conditioning system. Both refrigerants meet the 6.50 kW cooling target, but R-134a requires 1.790 kW of compressor power compared with 1.998 kW for R-1234yf. R-134a also achieves a higher cooling coefficient of performance (3.630 vs. 3.253) and requires a lower refrigerant mass flow rate. Under the conditions analyzed, R-134a delivers the same cooling capacity with less compressor power.
