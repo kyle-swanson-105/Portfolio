@@ -19,3 +19,17 @@ I compare the compressor inlet volumetric flow rates to estimate how much compre
 ## Part A: R-1234yf Operating Pressures
 
 ![Handwritten calculations for the evaporator pressure, condenser pressure, and compressor pressure ratio]({{ '/assets/images/part-a-calculations.webp' | relative_url }})
+
+These are my handwritten calculations for the evaporator pressure, condenser pressure, and compressor pressure ratio in an automotive air-conditioning system using R-1234yf. I used linear interpolation in the refrigerant property tables to find the operating pressures at 5°C and 50°C. Dividing the condenser pressure by the evaporator pressure gave a compressor pressure ratio of approximately 3.49.
+
+## Part B: R-1234yf Thermodynamic States
+
+![Handwritten calculations for the four thermodynamic states of the R-1234yf refrigeration cycle]({{ '/assets/images/part-b-calculations.webp' | relative_url }})
+
+These are my handwritten calculations for the four thermodynamic states of the R-1234yf refrigeration cycle. I used refrigerant property tables and the constant-enthalpy assumption across the expansion valve to find a vapor quality of about 39.6% at the valve outlet. I then used the compressor’s isentropic efficiency to calculate the actual outlet enthalpy and determine that the refrigerant leaves the compressor as a superheated vapor.
+
+## Part C: R-1234yf System Performance
+
+![Handwritten calculations for the refrigeration effect, refrigerant flow rates, compressor power, cooling coefficient of performance, and condenser heat rejection]({{ '/assets/images/part-c-calculations.webp' | relative_url }})
+
+These are my handwritten calculations for the performance of an automotive air-conditioning system using R-1234yf. I used refrigerant enthalpy differences to calculate the refrigeration effect, mass flow rate, and compressor power. The system delivers 6.50 kW of cooling with about 2.00 kW of compressor power, giving a cooling coefficient of performance of 3.25.
